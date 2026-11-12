@@ -272,7 +272,7 @@ I build techno-economic models for battery storage and
 energy management systems with a focus on the Indian 
 and European C&I markets.
 
-[LinkedIn](https://linkedin.com/in/abhishekkumar-panchal-2391a4253) 
+[LinkedIn](https://www.linkedin.com/in/abhishekkumar-prakashkumar-panchal) 
 | [GitHub](https://github.com/Abhishek1268)
 | abhishekpanchal3041@gmail.com
 
