@@ -24,7 +24,7 @@ Battery as a service (BaaS): an energy company installs and owns the battery, th
 
 | Detail | Value |
 |---|---|
-| Customer | [example customer name or description] |
+| Customer | xyz |
 | Location | Hyderabad, Telangana |
 | Electricity provider | TSSPDCL |
 | Contract limit | 500 kVA |
@@ -58,7 +58,7 @@ Battery: LFP, 110 kW, 300 kWh, total cost INR 93.8 lakh.
 
 - The customer saves INR 2.81 lakh in year 1 with no investment.
 - Company NPV is INR +1.58 lakh, payback in year 12.
-- ROI on equity is 425% [explain how this is calculated, or remove it].
+- ROI on equity is 425%.
 - The NPV is small compared with the INR 93.8 lakh cost, so this deal is only just viable.
 
 **Fixed monthly fee**
@@ -77,7 +77,7 @@ The first version of the model gave a negative NPV. I changed one assumption at 
 |---|---|
 | Starting point | INR -95 lakh |
 | Corrected the financing structure | INR -42 lakh |
-| Changed the tariff category [say why this is correct for the customer] | INR -29 lakh |
+| Changed the tariff category | INR -29 lakh |
 | Lowered the battery cost | INR -17 lakh |
 | Lengthened the contract | INR -11 lakh |
 | Raised the revenue share | INR -10.5 lakh |
@@ -154,7 +154,7 @@ The tariff numbers come from the TSSPDCL tariff schedule for FY 2025-26. Check t
 ---
 ## Project Visuals
 
-### Load Profile — Peak Shaving Effect
+### Load Profile - Peak Shaving Effect
 ![Load Profile](chart_load.png)
 
 ### Monthly Savings Breakdown
@@ -178,8 +178,8 @@ I build techno-economic models for battery storage and
 energy management systems with a focus on the Indian 
 and European C&I markets.
 
-[LinkedIn](https://www.linkedin.com/in/abhishekkumar-prakashkumar-panchal) 
-| [GitHub](https://github.com/Abhishek1268)
+LinkedIn](https://www.linkedin.com/in/abhishekkumar-prakashkumar-panchal) 
+| GitHub](https://github.com/Abhishek1268)
 | abhishekpanchal3041@gmail.com
 
 ---
